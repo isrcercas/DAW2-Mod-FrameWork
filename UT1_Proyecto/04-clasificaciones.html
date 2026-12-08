@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Enlace a BootStrap incluidos en la carpeta Node_Modules -->
+    <link
+      rel="stylesheet"
+      href="./node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.min.css">
+
+    <!-- Enlace a mi file de estilos personalizados -->
+
+    <link rel="stylesheet" href="./css/icc-style.css" />
+
+    <title>LA LIGA DEPORTIVA DEL INSTITUTO ICC</title>
+  </head>
+  <body>
+    <!-- encabezado navbar con todas las secciones o apartados -->
+
+    <!-- Comienzo del NavBar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"
+          >Liga Deportiva Instituto ICC</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarIcc">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarIcc">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Inicio</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link"
+                href="#"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+              >
+                Competiciones
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="02-equipos.html">Equipos</a></li>
+                <li><a class="dropdown-item" href="03-resultados.html">Resultados</a></li>
+                <li><a class="dropdown-item" href="04-clasificaciones.html">Clasificación</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="05-jugadores.html">Jugadores</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="06-arbitros.html">Arbitros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="07-contacto.html">Contactanos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Fin del NavBar -->
+
+ <!-- Inicio Seccion Principal -->
+    <section id="inicio" class="principal-section-icc">
+      <div class="container">
+        <div class="slogan-principal-icc mx-auto ">
+          <h1 class="display-4 fw-bold">La pasion por del deporte</h1>
+          <p class="lead mb-4">
+            La mejor liga Deportiva del Instituto - Temporada 26/27
+          </p>
+        </div>  
+        <!-- Boton Suscripcion en Modal-->
+          <button
+            class="btn btn-info btn-lg btn-animado mt-2"
+            data-bs-toggle="modal"
+            data-bs-target="#modalSuscripcion">
+            ! Ya puedes suscribirte ¡
+          </button>
+      </div>
+    </section>
+
+    <!-- Fin Seccion Principal -->
+
+    
+<!-- Inicio titulo pagina -->
+    <section >
+      <div class="container">
+        <div class="titulo-section-icc mx-auto mt-2 mb-2">
+          <h2 class="text-center display-4 fw-bold">RELACION DE JUGADORES</h2>
+        </div>
+      </div>
+    </section>
+    <!-- Fin titulo pagina -->
+
+    <!-- Inicio footer -->
+     <section id="footer" class="py-5 bg-dark text-light text-center">
+      <div class="container">
+        <p class="mb-2">Estamos en estas redes sociales:</p>  
+        <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-instagram"></i></a>
+        <p class="mt-3 mb-0">Email: liga@instituto.com | &copy; 2026/2027 Liga Deportiva. Todos los derechos reservados.</p>
+            <a href="#" class="text-white-50 small">Aviso Legal</a> | <a href="#" class="text-white-50 small">Política de Privacidad</a>
+
+      </div>
+
+     </section>
+    <!-- Fin footer -->
+
+    <!-- Script BootStrap -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+
