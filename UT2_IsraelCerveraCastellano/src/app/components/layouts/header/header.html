@@ -1,52 +1,38 @@
-<!-- Comienzo del NavBar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
-      <div class="container">
-        <a class="navbar-brand" routerLink="/"
-          >Liga Deportiva Instituto ICC</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarIcc">
-          <span class="navbar-toggler-icon"></span>
-        </button>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/">Liga Deportiva Instituto ICC</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarIcc">
+      <span class="navbar-toggler-icon"></span>
+    </button>
 
-        <div class="collapse navbar-collapse" id="navbarIcc">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" routerLink="/" routerLinkActive="active">Inicio</a>
-            </li>
+    <div class="collapse navbar-collapse" id="navbarIcc">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Inicio</a>
+        </li>
 
-            <li class="nav-item dropdown">
-              <a
-                class="nav-link"
-                routerLink="/" [queryParams]="{ vista: 'competiciones' }"
-                id="navbarDropdown"
-                role="button"
-                data-bs-toggle="dropdown"
-              >
-                Competiciones
-              </a>
-              <ul class="dropdown-menu">
-                <li><a class="dropdown-item" routerLink="/" [queryParams]="{ vista: 'equipos' }">Equipos</a></li>
-                <li><a class="dropdown-item" routerLink="/" [queryParams]="{ vista: 'calendario' }">Resultados</a></li>
-                <li><a class="dropdown-item" routerLink="/" [queryParams]="{ vista: 'clasificaciones' }">Clasificación</a></li>
-              </ul>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" routerLink="/" [queryParams]="{ vista: 'jugadores' }">Jugadores/Arbitros</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" routerLink="/" [queryParams]="{ vista: 'calendario' }">Calendario</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" routerLink="/" [queryParams]="{ vista: 'contacto' }">Contactanos</a>
-            </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+            Competiciones
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink="/equipos" routerLinkActive="active">Equipos</a></li>
+            <li><a class="dropdown-item" routerLink="/calendario" routerLinkActive="active">Calendario</a></li>
+            <li><a class="dropdown-item" routerLink="/clasificaciones" routerLinkActive="active">Clasificación</a></li>
+            <li><a class="dropdown-item" routerLink="/competiciones" routerLinkActive="active">Competiciones</a></li>
           </ul>
-        </div>
-      </div>
-    </nav>
-    <!-- Fin del NavBar -->
+        </li>
 
-    
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/jugadores" routerLinkActive="active">Jugadores</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/calendario" routerLinkActive="active">Calendario</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contacto" routerLinkActive="active">Contáctanos</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

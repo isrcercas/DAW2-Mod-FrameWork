@@ -65,3 +65,13 @@
             .hero-section h1 { font-size: 1.8rem; }
             .hero-section p { font-size: 1rem; }
         }
+
+        /* Responsive general */
+        img, table { max-width: 100%; }
+        .table-responsive { overflow-x: auto; }
+
+        @media (max-width: 768px) {
+        .navbar-brand { font-size: 1rem; }
+        main { padding: 1rem; }
+        h1, h2 { font-size: 1.5rem; }
+        }
