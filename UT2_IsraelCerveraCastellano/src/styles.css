@@ -1,0 +1,67 @@
+/* You can add global styles to this file, and also import other style files */
+
+
+        .principal-section-icc {
+            background-image: url('/images/competiciones.png');
+            background-size: cover;
+            background-position: center;
+            height: 270px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #0f172a;
+        }
+
+        .slogan-principal-icc{
+            width: 75%;
+            background: #2D4059;
+            padding: 2px;
+            border-radius: 50px;
+            color: #E8E2D8;
+            
+        }
+        
+        .titulo-section-icc{
+            width: 75%; 
+            background: #2D4059;
+            padding: 2px;
+            border-radius: 50px;
+            color: #E8E2D8;
+            
+        }
+
+        .buscarJugatros, .listaJugatros{
+            max-width: 720px;
+            width: 75%;
+        }
+
+
+        /* Animación interactiva de botones (Requisito) */
+        .btn-animado {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .btn-animado:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+        }
+
+        /* Transición suave para los dropdowns (Requisito) */
+        .dropdown-menu {
+            transition: all 0.3s ease-in-out;
+            opacity: 0;
+            transform: translateY(10px);
+            display: block;
+            visibility: hidden;
+        }
+        .dropdown:hover .dropdown-menu {
+            opacity: 1;
+            transform: translateY(0);
+            visibility: visible;
+        }
+
+        /* Ajuste para tablas en móviles */
+        @media (max-width: 576px) {
+            .hero-section h1 { font-size: 1.8rem; }
+            .hero-section p { font-size: 1rem; }
+        }

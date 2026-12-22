@@ -1,0 +1,87 @@
+<!-- Inicio Seccion Principal -->
+    <section id="inicio" class="principal-section-icc ">
+      <div class="container">
+        <div class="slogan-principal-icc mx-auto">
+          <h1 class="display-4 fw-bold">La pasion por del deporte</h1>
+          <p class="lead mb-4">
+            La mejor liga Deportiva del Instituto - Temporada 26/27
+          </p>
+        </div>  
+        <!-- Boton Suscripcion en Modal-->
+          <button
+            class="btn btn-info btn-lg btn-animado mt-2"
+            id="buttonModal"
+            data-bs-toggle="modal"
+            data-bs-target="#modalSuscripcion">
+            ! Ya puedes suscribirte ¡
+          </button>
+      </div>
+    </section>
+    <!-- Fin Seccion Principal -->
+
+    <!-- Inicio de Carrusel -->
+    <section class="py-5 bg bg-light">
+      <div class="container">
+          
+        <h2 class="text-center mb-4">Carrusel</h2>
+          
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-6">
+              <div class="card h-100 bg-danger text-light">
+                <div class="card-body text-center">
+                  <h3>Carrulsel</h3>
+                  <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non tempore officiis voluptates voluptatem perferendis possimus doloribu.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-12 col-md-6 col-lg-6">
+              <div class="card h-100 bg-success text-light">
+                <div class="card-body text-center">
+                  <h3>Carrulsel</h3>
+                  <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non tempore officiis voluptates voluptatem perferendis possimus doloribu.
+                  </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+    <!-- Fin de Carrusel -->
+
+    <!-- Inicio Seccion de Equipos -->
+    @if (vista() === 'equipos') {
+      <app-equipos></app-equipos>
+    }
+    <!-- Fin Seccion de Equipos -->  
+    
+  <!-- Inicio Seccion de Competiciones -->
+    @if (vista() === 'competiciones') {
+      <app-competiciones></app-competiciones>
+    }
+  <!-- FinSeccion de Competiciones -->
+
+  <!-- Inicio Seccion de Clasificaciones -->
+    @if (vista() === 'clasificaciones') {
+      <app-clasificaciones></app-clasificaciones>
+    }
+  <!-- Fin Seccion de Clasificaciones -->
+
+  <!-- Inicio Seccion de Jugadores/Arbitros -->
+    @if (vista() === 'jugadores') {
+      <app-jugadores></app-jugadores>
+    }
+  <!-- Fin Seccion de Jugadores/Arbitros -->
+
+  <!-- Inicio Seccion de Calendario -->
+  @if (vista() === 'calendario') {
+    <app-calendario></app-calendario>
+  }
+  <!-- FinSeccion de Calendario -->
+
+  <!-- Inicio Seccion de Contacto -->
+  @if (vista() === 'contacto') {
+    <app-contacto></app-contacto>
+  }
+  <!-- FinSeccion de Contacto -->
